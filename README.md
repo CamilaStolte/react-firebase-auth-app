@@ -34,38 +34,6 @@ npm run build
 npm run preview
 ```
 
-## 🔥 Configuração Firebase
-
-1. Crie um projeto no [Firebase Console](https://console.firebase.google.com/)
-2. Ative Authentication (Email/Password)
-3. Ative Firestore Database
-4. Configure as credenciais no arquivo `src/firebase.js`
-
-## 🌐 Deploy na Vercel
-
-### Opção 1: Deploy via GitHub
-1. Faça push do código para um repositório GitHub
-2. Acesse [Vercel](https://vercel.com/)
-3. Conecte sua conta GitHub
-4. Importe o repositório
-5. Configure as variáveis de ambiente do Firebase
-6. Deploy automático!
-
-### Opção 2: Deploy via CLI
-```bash
-# Instalar Vercel CLI
-npm i -g vercel
-
-# Fazer login
-vercel login
-
-# Deploy
-vercel
-
-# Deploy para produção
-vercel --prod
-```
-
 ## 📁 Estrutura do Projeto
 
 ```
@@ -80,23 +48,3 @@ src/
 ├── App.jsx
 └── main.jsx
 ```
-
-## 🔐 Variáveis de Ambiente (Vercel)
-
-Configure as seguintes variáveis no painel da Vercel:
-
-- `VITE_FIREBASE_API_KEY`
-- `VITE_FIREBASE_AUTH_DOMAIN`
-- `VITE_FIREBASE_PROJECT_ID`
-- `VITE_FIREBASE_STORAGE_BUCKET`
-- `VITE_FIREBASE_MESSAGING_SENDER_ID`
-- `VITE_FIREBASE_APP_ID`
-
-## 📝 Commits Organizados
-
-O projeto foi desenvolvido com commits separados por funcionalidade:
-- feat: implementa página de Login com autenticação Firebase
-- feat: implementa página de Cadastro com 5 campos e integração Firebase
-- feat: implementa página Principal com exibição de dados do usuário
-- feat: configura rotas React Router e estrutura base da aplicação
-- feat: adiciona configuração Firebase e arquivos base do projeto Vite
